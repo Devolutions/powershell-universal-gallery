@@ -183,6 +183,13 @@
     "description": "A barcode scanner component for PowerShell universal. Uses your device camera, compatible with mobile devices."
   },
   {
+    "name": "PowerShellUniversal.Component.CalendarKit",
+    "version": "1.0.0",
+    "source": "PowerShellGallery",
+    "projectUrl": "https://github.com/steviecoaster/PowerShellUniversal.Component.CalendarKit",
+    "description": "Calendar component for PowerShell Universal. Provides a full-featured calendar with day, week, month, and list views, event management, and server-driven refresh."
+  },
+  {
     "name": "PowerShellUniversal.HealthCheck.ExcessiveRunspaces",
     "version": "1.0.0",
     "source": "PowerShellGallery",
