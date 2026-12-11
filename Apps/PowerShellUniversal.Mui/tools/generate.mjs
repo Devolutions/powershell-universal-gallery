@@ -334,6 +334,11 @@ function renderMetadata(specs) {
             lines.push(`            ${psString(parameter.parameter)} = @(${psString(parameter.name)}, ${psString(metadataKind(parameter.kind))})`);
         }
         lines.push('        }');
+        lines.push('        EnumValues = @{');
+        for (const parameter of spec.parameters.filter((item) => item.kind === 'enum' && item.values?.length > 0)) {
+            lines.push(`            ${psString(parameter.parameter)} = @(${parameter.values.map(psString).join(', ')})`);
+        }
+        lines.push('        }');
         lines.push('    }');
     }
 

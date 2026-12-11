@@ -29,6 +29,7 @@ function eventUrl(name, form) {
 
 export default function PsuForm({ id, submitText, cancelText, buttonVariant, disableSubmitOnEnter, resetOnSubmit, hideSubmit, loadingComponent, onCancel, node, children, ref }) {
     const fields = React.useRef(new Map());
+    const submittingRef = React.useRef(false);
     const [validation, setValidation] = React.useState({ valid: true, message: null });
     const [submitting, setSubmitting] = React.useState(false);
     const [output, setOutput] = React.useState(null);
@@ -103,16 +104,17 @@ export default function PsuForm({ id, submitText, cancelText, buttonVariant, dis
     }, [validateEvent, validate]);
 
     const submit = React.useCallback(async ({ skipValidation } = {}) => {
-        if (!submitEvent) {
+        if (!submitEvent || submittingRef.current) {
             return;
         }
 
-        if (validateEvent && !skipValidation && !(await validate())) {
-            return;
-        }
-
+        submittingRef.current = true;
         setSubmitting(true);
         try {
+            if (validateEvent && !skipValidation && !(await validate())) {
+                return;
+            }
+
             const result = await fetchSend('POST', eventUrl(submitEvent, true), getValues());
             if (isErrorResult(result)) {
                 logErrorResult(result);
@@ -132,6 +134,7 @@ export default function PsuForm({ id, submitText, cancelText, buttonVariant, dis
         } catch (error) {
             reportError(error);
         } finally {
+            submittingRef.current = false;
             setSubmitting(false);
         }
     }, [submitEvent, validateEvent, validate, getValues, resetOnSubmit]);

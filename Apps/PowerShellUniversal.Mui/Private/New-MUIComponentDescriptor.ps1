@@ -108,7 +108,15 @@ function New-MUIComponentDescriptor {
             continue
         }
 
-        $Value = ConvertTo-MUIPropValue -Id $Id -PropName $Map[0] -Kind $Map[1] -Value $Parameters[$Key] -Cmdlet $Cmdlet
+        $Value = $Parameters[$Key]
+        foreach ($AllowedValue in $Metadata.EnumValues[$Key]) {
+            if ([string]$Value -ieq [string]$AllowedValue) {
+                $Value = $AllowedValue
+                break
+            }
+        }
+
+        $Value = ConvertTo-MUIPropValue -Id $Id -PropName $Map[0] -Kind $Map[1] -Value $Value -Cmdlet $Cmdlet
         if ($null -ne $Value) {
             # Keeps props such as MenuProps from being camelCased by the server serializer.
             $Props[(ConvertTo-MUIKey $Map[0])] = $Value

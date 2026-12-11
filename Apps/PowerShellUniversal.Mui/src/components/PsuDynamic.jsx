@@ -8,25 +8,30 @@ import { renderContent } from '../render.jsx';
 export default function PsuDynamic({ id, autoRefresh, autoRefreshInterval, loadingComponent }) {
     const [state, setState] = React.useState({ loaded: false, content: null, error: null });
     const version = React.useRef(0);
+    const latestLoad = React.useRef(Promise.resolve());
 
-    const load = React.useCallback(async () => {
+    const load = React.useCallback(() => {
         const current = ++version.current;
-        try {
-            const result = await fetchElement(id);
-            if (current !== version.current) {
-                return;
-            }
+        const request = (async () => {
+            try {
+                const result = await fetchElement(id);
+                if (current !== version.current) {
+                    return;
+                }
 
-            if (isErrorResult(result)) {
-                setState({ loaded: true, content: null, error: getErrorMessage(result) });
-            } else {
-                setState({ loaded: true, content: result, error: null });
+                if (isErrorResult(result)) {
+                    setState({ loaded: true, content: null, error: getErrorMessage(result) });
+                } else {
+                    setState({ loaded: true, content: result, error: null });
+                }
+            } catch (error) {
+                if (current === version.current) {
+                    setState({ loaded: true, content: null, error: error.message });
+                }
             }
-        } catch (error) {
-            if (current === version.current) {
-                setState({ loaded: true, content: null, error: error.message });
-            }
-        }
+        })();
+        latestLoad.current = request;
+        return request;
     }, [id]);
 
     React.useEffect(() => {
@@ -47,8 +52,38 @@ export default function PsuDynamic({ id, autoRefresh, autoRefreshInterval, loadi
             return undefined;
         }
 
-        const timer = setInterval(load, Math.max(1, autoRefreshInterval ?? 10) * 1000);
-        return () => clearInterval(timer);
+        let cancelled = false;
+        let timer;
+        const waitForLoad = async () => {
+            let request;
+            do {
+                request = latestLoad.current;
+                await request;
+            } while (request !== latestLoad.current);
+        };
+        const schedule = async () => {
+            await waitForLoad();
+            if (cancelled) {
+                return;
+            }
+
+            timer = setTimeout(async () => {
+                await waitForLoad();
+                if (cancelled) {
+                    return;
+                }
+
+                await load();
+                if (!cancelled) {
+                    schedule();
+                }
+            }, Math.max(1, autoRefreshInterval ?? 10) * 1000);
+        };
+        schedule();
+        return () => {
+            cancelled = true;
+            clearTimeout(timer);
+        };
     }, [autoRefresh, autoRefreshInterval, load]);
 
     let children;

@@ -39,6 +39,9 @@ $Script:MUIComponents = @{
             'Title' = @('title', 'value')
             'Variant' = @('variant', 'value')
         }
+        EnumValues = @{
+            'Variant' = @('elevation', 'outlined')
+        }
     }
     'AccordionActions' = @{
         Component = 'AccordionActions'
@@ -66,6 +69,8 @@ $Script:MUIComponents = @{
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
         }
+        EnumValues = @{
+        }
     }
     'AccordionDetails' = @{
         Component = 'AccordionDetails'
@@ -91,6 +96,8 @@ $Script:MUIComponents = @{
             'Sx' = @('sx', 'value')
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
+        }
+        EnumValues = @{
         }
     }
     'AccordionSummary' = @{
@@ -133,6 +140,8 @@ $Script:MUIComponents = @{
             'TouchRippleProps' = @('TouchRippleProps', 'value')
             'Type' = @('type', 'value')
         }
+        EnumValues = @{
+        }
     }
     'Alert' = @{
         Component = 'Alert'
@@ -172,6 +181,11 @@ $Script:MUIComponents = @{
             'Title' = @('title', 'value')
             'Variant' = @('variant', 'value')
         }
+        EnumValues = @{
+            'Color' = @('success', 'info', 'warning', 'error')
+            'Severity' = @('success', 'info', 'warning', 'error')
+            'Variant' = @('outlined', 'filled', 'standard')
+        }
     }
     'AlertTitle' = @{
         Component = 'AlertTitle'
@@ -205,6 +219,10 @@ $Script:MUIComponents = @{
             'Variant' = @('variant', 'value')
             'VariantMapping' = @('variantMapping', 'value')
         }
+        EnumValues = @{
+            'Align' = @('left', 'right', 'center', 'inherit', 'justify')
+            'Variant' = @('button', 'caption', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'inherit', 'subtitle1', 'subtitle2', 'body1', 'body2', 'overline')
+        }
     }
     'AppBar' = @{
         Component = 'AppBar'
@@ -237,6 +255,11 @@ $Script:MUIComponents = @{
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
             'Variant' = @('variant', 'value')
+        }
+        EnumValues = @{
+            'Color' = @('inherit', 'default', 'success', 'info', 'warning', 'error', 'primary', 'secondary', 'transparent')
+            'Position' = @('fixed', 'absolute', 'sticky', 'static', 'relative')
+            'Variant' = @('elevation', 'outlined')
         }
     }
     'Autocomplete' = @{
@@ -327,6 +350,9 @@ $Script:MUIComponents = @{
             'Title' = @('title', 'value')
             'Value' = @('value', 'value')
         }
+        EnumValues = @{
+            'Size' = @('small', 'medium')
+        }
     }
     'Avatar' = @{
         Component = 'Avatar'
@@ -361,6 +387,9 @@ $Script:MUIComponents = @{
             'Title' = @('title', 'value')
             'Variant' = @('variant', 'value')
         }
+        EnumValues = @{
+            'Variant' = @('square', 'rounded', 'circular')
+        }
     }
     'AvatarGroup' = @{
         Component = 'AvatarGroup'
@@ -394,6 +423,9 @@ $Script:MUIComponents = @{
             'Title' = @('title', 'value')
             'Total' = @('total', 'value')
             'Variant' = @('variant', 'value')
+        }
+        EnumValues = @{
+            'Variant' = @('square', 'rounded', 'circular')
         }
     }
     'Backdrop' = @{
@@ -443,6 +475,8 @@ $Script:MUIComponents = @{
             'TransitionDuration' = @('transitionDuration', 'value')
             'UnmountOnExit' = @('unmountOnExit', 'value')
         }
+        EnumValues = @{
+        }
     }
     'Badge' = @{
         Component = 'Badge'
@@ -480,6 +514,11 @@ $Script:MUIComponents = @{
             'Title' = @('title', 'value')
             'Variant' = @('variant', 'value')
         }
+        EnumValues = @{
+            'Color' = @('default', 'success', 'info', 'warning', 'error', 'primary', 'secondary')
+            'Overlap' = @('circular', 'rectangular')
+            'Variant' = @('standard', 'dot')
+        }
     }
     'BottomNavigation' = @{
         Component = 'BottomNavigation'
@@ -509,6 +548,8 @@ $Script:MUIComponents = @{
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
             'Value' = @('value', 'value')
+        }
+        EnumValues = @{
         }
     }
     'BottomNavigationAction' = @{
@@ -556,6 +597,8 @@ $Script:MUIComponents = @{
             'Type' = @('type', 'value')
             'Value' = @('value', 'value')
         }
+        EnumValues = @{
+        }
     }
     'Box' = @{
         Component = 'Box'
@@ -582,6 +625,8 @@ $Script:MUIComponents = @{
             'Sx' = @('sx', 'value')
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
+        }
+        EnumValues = @{
         }
     }
     'Breadcrumbs' = @{
@@ -616,6 +661,8 @@ $Script:MUIComponents = @{
             'Sx' = @('sx', 'value')
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
+        }
+        EnumValues = @{
         }
     }
     'Button' = @{
@@ -669,6 +716,12 @@ $Script:MUIComponents = @{
             'Value' = @('value', 'value')
             'Variant' = @('variant', 'value')
         }
+        EnumValues = @{
+            'Color' = @('inherit', 'success', 'info', 'warning', 'error', 'primary', 'secondary')
+            'LoadingPosition' = @('center', 'start', 'end')
+            'Size' = @('small', 'large', 'medium')
+            'Variant' = @('text', 'outlined', 'contained')
+        }
     }
     'ButtonBase' = @{
         Component = 'ButtonBase'
@@ -709,6 +762,8 @@ $Script:MUIComponents = @{
             'Type' = @('type', 'value')
             'Value' = @('value', 'value')
         }
+        EnumValues = @{
+        }
     }
     'ButtonGroup' = @{
         Component = 'ButtonGroup'
@@ -745,6 +800,12 @@ $Script:MUIComponents = @{
             'Title' = @('title', 'value')
             'Variant' = @('variant', 'value')
         }
+        EnumValues = @{
+            'Color' = @('inherit', 'success', 'info', 'warning', 'error', 'primary', 'secondary')
+            'Orientation' = @('horizontal', 'vertical')
+            'Size' = @('small', 'large', 'medium')
+            'Variant' = @('text', 'outlined', 'contained')
+        }
     }
     'Card' = @{
         Component = 'Card'
@@ -775,6 +836,9 @@ $Script:MUIComponents = @{
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
             'Variant' = @('variant', 'value')
+        }
+        EnumValues = @{
+            'Variant' = @('elevation', 'outlined')
         }
     }
     'CardActionArea' = @{
@@ -818,6 +882,8 @@ $Script:MUIComponents = @{
             'Type' = @('type', 'value')
             'Value' = @('value', 'value')
         }
+        EnumValues = @{
+        }
     }
     'CardActions' = @{
         Component = 'CardActions'
@@ -845,6 +911,8 @@ $Script:MUIComponents = @{
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
         }
+        EnumValues = @{
+        }
     }
     'CardContent' = @{
         Component = 'CardContent'
@@ -871,6 +939,8 @@ $Script:MUIComponents = @{
             'Sx' = @('sx', 'value')
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
+        }
+        EnumValues = @{
         }
     }
     'CardHeader' = @{
@@ -904,6 +974,8 @@ $Script:MUIComponents = @{
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'node')
         }
+        EnumValues = @{
+        }
     }
     'CardMedia' = @{
         Component = 'CardMedia'
@@ -932,6 +1004,8 @@ $Script:MUIComponents = @{
             'Sx' = @('sx', 'value')
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
+        }
+        EnumValues = @{
         }
     }
     'Checkbox' = @{
@@ -986,6 +1060,10 @@ $Script:MUIComponents = @{
             'TouchRippleProps' = @('TouchRippleProps', 'value')
             'Value' = @('value', 'value')
         }
+        EnumValues = @{
+            'Color' = @('default', 'success', 'info', 'warning', 'error', 'primary', 'secondary')
+            'Size' = @('small', 'large', 'medium')
+        }
     }
     'Chip' = @{
         Component = 'Chip'
@@ -1027,6 +1105,11 @@ $Script:MUIComponents = @{
             'Title' = @('title', 'value')
             'Variant' = @('variant', 'value')
         }
+        EnumValues = @{
+            'Color' = @('default', 'success', 'info', 'warning', 'error', 'primary', 'secondary')
+            'Size' = @('small', 'medium')
+            'Variant' = @('outlined', 'filled')
+        }
     }
     'CircularProgress' = @{
         Component = 'CircularProgress'
@@ -1062,6 +1145,10 @@ $Script:MUIComponents = @{
             'Value' = @('value', 'value')
             'Variant' = @('variant', 'value')
         }
+        EnumValues = @{
+            'Color' = @('inherit', 'success', 'info', 'warning', 'error', 'primary', 'secondary')
+            'Variant' = @('indeterminate', 'determinate')
+        }
     }
     'ClickAwayListener' = @{
         Component = 'ClickAwayListener'
@@ -1070,6 +1157,8 @@ $Script:MUIComponents = @{
             'MouseEvent' = @('mouseEvent', 'value')
             'OnClickAway' = @('onClickAway', 'event')
             'TouchEvent' = @('touchEvent', 'value')
+        }
+        EnumValues = @{
         }
     }
     'Collapse' = @{
@@ -1118,6 +1207,9 @@ $Script:MUIComponents = @{
             'Title' = @('title', 'value')
             'UnmountOnExit' = @('unmountOnExit', 'value')
         }
+        EnumValues = @{
+            'Orientation' = @('horizontal', 'vertical')
+        }
     }
     'Container' = @{
         Component = 'Container'
@@ -1148,12 +1240,16 @@ $Script:MUIComponents = @{
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
         }
+        EnumValues = @{
+        }
     }
     'CssBaseline' = @{
         Component = 'CssBaseline'
         Parameters = @{
             'Classes' = @('classes', 'value')
             'EnableColorScheme' = @('enableColorScheme', 'value')
+        }
+        EnumValues = @{
         }
     }
     'Dialog' = @{
@@ -1204,6 +1300,9 @@ $Script:MUIComponents = @{
             'Title' = @('title', 'value')
             'TransitionDuration' = @('transitionDuration', 'value')
         }
+        EnumValues = @{
+            'Scroll' = @('body', 'paper')
+        }
     }
     'DialogActions' = @{
         Component = 'DialogActions'
@@ -1231,6 +1330,8 @@ $Script:MUIComponents = @{
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
         }
+        EnumValues = @{
+        }
     }
     'DialogContent' = @{
         Component = 'DialogContent'
@@ -1257,6 +1358,8 @@ $Script:MUIComponents = @{
             'Sx' = @('sx', 'value')
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
+        }
+        EnumValues = @{
         }
     }
     'DialogContentText' = @{
@@ -1291,6 +1394,10 @@ $Script:MUIComponents = @{
             'Variant' = @('variant', 'value')
             'VariantMapping' = @('variantMapping', 'value')
         }
+        EnumValues = @{
+            'Align' = @('left', 'right', 'center', 'inherit', 'justify')
+            'Variant' = @('button', 'caption', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'inherit', 'subtitle1', 'subtitle2', 'body1', 'body2', 'overline')
+        }
     }
     'DialogTitle' = @{
         Component = 'DialogTitle'
@@ -1324,6 +1431,10 @@ $Script:MUIComponents = @{
             'Variant' = @('variant', 'value')
             'VariantMapping' = @('variantMapping', 'value')
         }
+        EnumValues = @{
+            'Align' = @('left', 'right', 'center', 'inherit', 'justify')
+            'Variant' = @('button', 'caption', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'inherit', 'subtitle1', 'subtitle2', 'body1', 'body2', 'overline')
+        }
     }
     'Divider' = @{
         Component = 'Divider'
@@ -1355,6 +1466,11 @@ $Script:MUIComponents = @{
             'TextAlign' = @('textAlign', 'value')
             'Title' = @('title', 'value')
             'Variant' = @('variant', 'value')
+        }
+        EnumValues = @{
+            'Orientation' = @('horizontal', 'vertical')
+            'TextAlign' = @('left', 'right', 'center')
+            'Variant' = @('inset', 'middle', 'fullWidth')
         }
     }
     'Drawer' = @{
@@ -1403,6 +1519,10 @@ $Script:MUIComponents = @{
             'TransitionDuration' = @('transitionDuration', 'value')
             'Variant' = @('variant', 'value')
         }
+        EnumValues = @{
+            'Anchor' = @('bottom', 'left', 'right', 'top')
+            'Variant' = @('permanent', 'persistent', 'temporary')
+        }
     }
     'Fab' = @{
         Component = 'Fab'
@@ -1448,6 +1568,11 @@ $Script:MUIComponents = @{
             'Value' = @('value', 'value')
             'Variant' = @('variant', 'value')
         }
+        EnumValues = @{
+            'Color' = @('inherit', 'default', 'success', 'info', 'warning', 'error', 'primary', 'secondary')
+            'Size' = @('small', 'large', 'medium')
+            'Variant' = @('circular', 'extended')
+        }
     }
     'Fade' = @{
         Component = 'Fade'
@@ -1487,6 +1612,8 @@ $Script:MUIComponents = @{
             'Timeout' = @('timeout', 'value')
             'Title' = @('title', 'value')
             'UnmountOnExit' = @('unmountOnExit', 'value')
+        }
+        EnumValues = @{
         }
     }
     'FilledInput' = @{
@@ -1544,6 +1671,11 @@ $Script:MUIComponents = @{
             'Type' = @('type', 'value')
             'Value' = @('value', 'value')
         }
+        EnumValues = @{
+            'Color' = @('success', 'info', 'warning', 'error', 'primary', 'secondary')
+            'Margin' = @('none', 'dense')
+            'Size' = @('small', 'medium')
+        }
     }
     'FormControl' = @{
         Component = 'FormControl'
@@ -1580,6 +1712,12 @@ $Script:MUIComponents = @{
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
             'Variant' = @('variant', 'value')
+        }
+        EnumValues = @{
+            'Color' = @('success', 'info', 'warning', 'error', 'primary', 'secondary')
+            'Margin' = @('none', 'dense', 'normal')
+            'Size' = @('small', 'medium')
+            'Variant' = @('outlined', 'filled', 'standard')
         }
     }
     'FormControlLabel' = @{
@@ -1620,6 +1758,9 @@ $Script:MUIComponents = @{
             'Title' = @('title', 'value')
             'Value' = @('value', 'value')
         }
+        EnumValues = @{
+            'LabelPlacement' = @('bottom', 'top', 'start', 'end')
+        }
     }
     'FormGroup' = @{
         Component = 'FormGroup'
@@ -1646,6 +1787,8 @@ $Script:MUIComponents = @{
             'Sx' = @('sx', 'value')
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
+        }
+        EnumValues = @{
         }
     }
     'FormHelperText' = @{
@@ -1681,6 +1824,10 @@ $Script:MUIComponents = @{
             'Title' = @('title', 'value')
             'Variant' = @('variant', 'value')
         }
+        EnumValues = @{
+            'Margin' = @('dense')
+            'Variant' = @('outlined', 'filled', 'standard')
+        }
     }
     'FormLabel' = @{
         Component = 'FormLabel'
@@ -1715,11 +1862,16 @@ $Script:MUIComponents = @{
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
         }
+        EnumValues = @{
+            'Color' = @('success', 'info', 'warning', 'error', 'primary', 'secondary')
+        }
     }
     'GlobalStyles' = @{
         Component = 'GlobalStyles'
         Parameters = @{
             'Styles' = @('styles', 'value')
+        }
+        EnumValues = @{
         }
     }
     'Grid' = @{
@@ -1755,6 +1907,9 @@ $Script:MUIComponents = @{
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
             'Wrap' = @('wrap', 'value')
+        }
+        EnumValues = @{
+            'Wrap' = @('wrap', 'nowrap', 'wrap-reverse')
         }
     }
     'Grow' = @{
@@ -1796,6 +1951,8 @@ $Script:MUIComponents = @{
             'Title' = @('title', 'value')
             'UnmountOnExit' = @('unmountOnExit', 'value')
         }
+        EnumValues = @{
+        }
     }
     'FontIcon' = @{
         Component = 'Icon'
@@ -1825,6 +1982,10 @@ $Script:MUIComponents = @{
             'Sx' = @('sx', 'value')
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
+        }
+        EnumValues = @{
+            'Color' = @('disabled', 'inherit', 'action', 'success', 'info', 'warning', 'error', 'primary', 'secondary')
+            'FontSize' = @('small', 'inherit', 'large', 'medium')
         }
     }
     'IconButton' = @{
@@ -1872,6 +2033,10 @@ $Script:MUIComponents = @{
             'Type' = @('type', 'value')
             'Value' = @('value', 'value')
         }
+        EnumValues = @{
+            'Color' = @('inherit', 'default', 'success', 'info', 'warning', 'error', 'primary', 'secondary')
+            'Size' = @('small', 'large', 'medium')
+        }
     }
     'ImageList' = @{
         Component = 'ImageList'
@@ -1903,6 +2068,9 @@ $Script:MUIComponents = @{
             'Title' = @('title', 'value')
             'Variant' = @('variant', 'value')
         }
+        EnumValues = @{
+            'Variant' = @('standard', 'masonry', 'quilted', 'woven')
+        }
     }
     'ImageListItem' = @{
         Component = 'ImageListItem'
@@ -1933,6 +2101,8 @@ $Script:MUIComponents = @{
             'Title' = @('title', 'value')
             'Value' = @('value', 'value')
         }
+        EnumValues = @{
+        }
     }
     'ImageListItemBar' = @{
         Component = 'ImageListItemBar'
@@ -1962,6 +2132,10 @@ $Script:MUIComponents = @{
             'Sx' = @('sx', 'value')
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'node')
+        }
+        EnumValues = @{
+            'ActionPosition' = @('left', 'right')
+            'Position' = @('bottom', 'top', 'below')
         }
     }
     'Input' = @{
@@ -2018,6 +2192,11 @@ $Script:MUIComponents = @{
             'Type' = @('type', 'value')
             'Value' = @('value', 'value')
         }
+        EnumValues = @{
+            'Color' = @('success', 'info', 'warning', 'error', 'primary', 'secondary')
+            'Margin' = @('none', 'dense')
+            'Size' = @('small', 'medium')
+        }
     }
     'InputAdornment' = @{
         Component = 'InputAdornment'
@@ -2048,6 +2227,10 @@ $Script:MUIComponents = @{
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
             'Variant' = @('variant', 'value')
+        }
+        EnumValues = @{
+            'Position' = @('start', 'end')
+            'Variant' = @('outlined', 'filled', 'standard')
         }
     }
     'InputBase' = @{
@@ -2102,6 +2285,11 @@ $Script:MUIComponents = @{
             'Type' = @('type', 'value')
             'Value' = @('value', 'value')
         }
+        EnumValues = @{
+            'Color' = @('success', 'info', 'warning', 'error', 'primary', 'secondary')
+            'Margin' = @('none', 'dense')
+            'Size' = @('small', 'medium')
+        }
     }
     'InputLabel' = @{
         Component = 'InputLabel'
@@ -2141,6 +2329,12 @@ $Script:MUIComponents = @{
             'Title' = @('title', 'value')
             'Variant' = @('variant', 'value')
         }
+        EnumValues = @{
+            'Color' = @('success', 'info', 'warning', 'error', 'primary', 'secondary')
+            'Margin' = @('dense')
+            'Size' = @('small', 'medium')
+            'Variant' = @('outlined', 'filled', 'standard')
+        }
     }
     'LinearProgress' = @{
         Component = 'LinearProgress'
@@ -2172,6 +2366,10 @@ $Script:MUIComponents = @{
             'Value' = @('value', 'value')
             'ValueBuffer' = @('valueBuffer', 'value')
             'Variant' = @('variant', 'value')
+        }
+        EnumValues = @{
+            'Color' = @('inherit', 'success', 'info', 'warning', 'error', 'primary', 'secondary')
+            'Variant' = @('indeterminate', 'determinate', 'buffer', 'query')
         }
     }
     'Link' = @{
@@ -2211,6 +2409,11 @@ $Script:MUIComponents = @{
             'Variant' = @('variant', 'value')
             'VariantMapping' = @('variantMapping', 'value')
         }
+        EnumValues = @{
+            'Align' = @('left', 'right', 'center', 'inherit', 'justify')
+            'Underline' = @('none', 'hover', 'always')
+            'Variant' = @('button', 'caption', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'inherit', 'subtitle1', 'subtitle2', 'body1', 'body2', 'overline')
+        }
     }
     'List' = @{
         Component = 'List'
@@ -2240,6 +2443,8 @@ $Script:MUIComponents = @{
             'Sx' = @('sx', 'value')
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
+        }
+        EnumValues = @{
         }
     }
     'ListItem' = @{
@@ -2277,6 +2482,9 @@ $Script:MUIComponents = @{
             'Title' = @('title', 'value')
             'Value' = @('value', 'value')
         }
+        EnumValues = @{
+            'AlignItems' = @('center', 'flex-start')
+        }
     }
     'ListItemAvatar' = @{
         Component = 'ListItemAvatar'
@@ -2302,6 +2510,8 @@ $Script:MUIComponents = @{
             'Sx' = @('sx', 'value')
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
+        }
+        EnumValues = @{
         }
     }
     'ListItemButton' = @{
@@ -2346,6 +2556,9 @@ $Script:MUIComponents = @{
             'TouchRippleProps' = @('TouchRippleProps', 'value')
             'Type' = @('type', 'value')
         }
+        EnumValues = @{
+            'AlignItems' = @('center', 'flex-start')
+        }
     }
     'ListItemIcon' = @{
         Component = 'ListItemIcon'
@@ -2371,6 +2584,8 @@ $Script:MUIComponents = @{
             'Sx' = @('sx', 'value')
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
+        }
+        EnumValues = @{
         }
     }
     'ListItemSecondaryAction' = @{
@@ -2398,6 +2613,8 @@ $Script:MUIComponents = @{
             'Sx' = @('sx', 'value')
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
+        }
+        EnumValues = @{
         }
     }
     'ListItemText' = @{
@@ -2431,6 +2648,8 @@ $Script:MUIComponents = @{
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
         }
+        EnumValues = @{
+        }
     }
     'ListSubheader' = @{
         Component = 'ListSubheader'
@@ -2462,6 +2681,9 @@ $Script:MUIComponents = @{
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
             'Value' = @('value', 'value')
+        }
+        EnumValues = @{
+            'Color' = @('inherit', 'default', 'primary')
         }
     }
     'Menu' = @{
@@ -2515,6 +2737,10 @@ $Script:MUIComponents = @{
             'TransitionDuration' = @('transitionDuration', 'value')
             'Variant' = @('variant', 'value')
         }
+        EnumValues = @{
+            'AnchorReference' = @('none', 'anchorEl', 'anchorPosition')
+            'Variant' = @('menu', 'selectedMenu')
+        }
     }
     'MenuItem' = @{
         Component = 'MenuItem'
@@ -2558,6 +2784,8 @@ $Script:MUIComponents = @{
             'Type' = @('type', 'value')
             'Value' = @('value', 'value')
         }
+        EnumValues = @{
+        }
     }
     'MenuList' = @{
         Component = 'MenuList'
@@ -2591,6 +2819,9 @@ $Script:MUIComponents = @{
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
             'Variant' = @('variant', 'value')
+        }
+        EnumValues = @{
+            'Variant' = @('menu', 'selectedMenu')
         }
     }
     'MobileStepper' = @{
@@ -2628,6 +2859,10 @@ $Script:MUIComponents = @{
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
             'Variant' = @('variant', 'value')
+        }
+        EnumValues = @{
+            'Position' = @('bottom', 'top', 'static')
+            'Variant' = @('progress', 'text', 'dots')
         }
     }
     'Modal' = @{
@@ -2670,6 +2905,8 @@ $Script:MUIComponents = @{
             'Sx' = @('sx', 'value')
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
+        }
+        EnumValues = @{
         }
     }
     'NativeSelect' = @{
@@ -2729,6 +2966,12 @@ $Script:MUIComponents = @{
             'Value' = @('value', 'value')
             'Variant' = @('variant', 'value')
         }
+        EnumValues = @{
+            'Color' = @('success', 'info', 'warning', 'error', 'primary', 'secondary')
+            'Margin' = @('none', 'dense')
+            'Size' = @('small', 'medium')
+            'Variant' = @('outlined', 'filled', 'standard')
+        }
     }
     'OutlinedInput' = @{
         Component = 'OutlinedInput'
@@ -2784,6 +3027,11 @@ $Script:MUIComponents = @{
             'Type' = @('type', 'value')
             'Value' = @('value', 'value')
         }
+        EnumValues = @{
+            'Color' = @('success', 'info', 'warning', 'error', 'primary', 'secondary')
+            'Margin' = @('none', 'dense')
+            'Size' = @('small', 'medium')
+        }
     }
     'Pagination' = @{
         Component = 'Pagination'
@@ -2828,6 +3076,12 @@ $Script:MUIComponents = @{
             'Title' = @('title', 'value')
             'Variant' = @('variant', 'value')
         }
+        EnumValues = @{
+            'Color' = @('standard', 'primary', 'secondary')
+            'Shape' = @('rounded', 'circular')
+            'Size' = @('small', 'large', 'medium')
+            'Variant' = @('text', 'outlined')
+        }
     }
     'PaginationItem' = @{
         Component = 'PaginationItem'
@@ -2866,6 +3120,13 @@ $Script:MUIComponents = @{
             'Type' = @('type', 'value')
             'Variant' = @('variant', 'value')
         }
+        EnumValues = @{
+            'Color' = @('standard', 'primary', 'secondary')
+            'Shape' = @('rounded', 'circular')
+            'Size' = @('small', 'large', 'medium')
+            'Type' = @('page', 'next', 'previous', 'first', 'last', 'start-ellipsis', 'end-ellipsis')
+            'Variant' = @('text', 'outlined')
+        }
     }
     'Paper' = @{
         Component = 'Paper'
@@ -2895,6 +3156,9 @@ $Script:MUIComponents = @{
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
             'Variant' = @('variant', 'value')
+        }
+        EnumValues = @{
+            'Variant' = @('elevation', 'outlined')
         }
     }
     'Popover' = @{
@@ -2946,6 +3210,9 @@ $Script:MUIComponents = @{
             'TransformOrigin' = @('transformOrigin', 'value')
             'TransitionDuration' = @('transitionDuration', 'value')
         }
+        EnumValues = @{
+            'AnchorReference' = @('none', 'anchorEl', 'anchorPosition')
+        }
     }
     'Popper' = @{
         Component = 'Popper'
@@ -2983,12 +3250,17 @@ $Script:MUIComponents = @{
             'Title' = @('title', 'value')
             'Transition' = @('transition', 'value')
         }
+        EnumValues = @{
+            'Placement' = @('bottom', 'left', 'right', 'top', 'auto', 'auto-start', 'auto-end', 'top-start', 'top-end', 'bottom-start', 'bottom-end', 'right-start', 'right-end', 'left-start', 'left-end')
+        }
     }
     'Portal' = @{
         Component = 'Portal'
         Parameters = @{
             'Container' = @('container', 'element')
             'DisablePortal' = @('disablePortal', 'value')
+        }
+        EnumValues = @{
         }
     }
     'Radio' = @{
@@ -3041,6 +3313,10 @@ $Script:MUIComponents = @{
             'TouchRippleProps' = @('TouchRippleProps', 'value')
             'Value' = @('value', 'value')
         }
+        EnumValues = @{
+            'Color' = @('default', 'success', 'info', 'warning', 'error', 'primary', 'secondary')
+            'Size' = @('small', 'medium')
+        }
     }
     'RadioGroup' = @{
         Component = 'RadioGroup'
@@ -3071,6 +3347,8 @@ $Script:MUIComponents = @{
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
             'Value' = @('value', 'value')
+        }
+        EnumValues = @{
         }
     }
     'Rating' = @{
@@ -3116,6 +3394,9 @@ $Script:MUIComponents = @{
             'Title' = @('title', 'value')
             'Value' = @('value', 'value')
         }
+        EnumValues = @{
+            'Size' = @('small', 'large', 'medium')
+        }
     }
     'ScopedCssBaseline' = @{
         Component = 'ScopedCssBaseline'
@@ -3143,6 +3424,8 @@ $Script:MUIComponents = @{
             'Sx' = @('sx', 'value')
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
+        }
+        EnumValues = @{
         }
     }
     'Select' = @{
@@ -3214,6 +3497,12 @@ $Script:MUIComponents = @{
             'Value' = @('value', 'value')
             'Variant' = @('variant', 'value')
         }
+        EnumValues = @{
+            'Color' = @('success', 'info', 'warning', 'error', 'primary', 'secondary')
+            'Margin' = @('none', 'dense')
+            'Size' = @('small', 'medium')
+            'Variant' = @('outlined', 'filled', 'standard')
+        }
     }
     'Skeleton' = @{
         Component = 'Skeleton'
@@ -3244,6 +3533,9 @@ $Script:MUIComponents = @{
             'Title' = @('title', 'value')
             'Variant' = @('variant', 'value')
             'Width' = @('width', 'value')
+        }
+        EnumValues = @{
+            'Variant' = @('text', 'rounded', 'circular', 'rectangular')
         }
     }
     'Slide' = @{
@@ -3286,6 +3578,9 @@ $Script:MUIComponents = @{
             'Timeout' = @('timeout', 'value')
             'Title' = @('title', 'value')
             'UnmountOnExit' = @('unmountOnExit', 'value')
+        }
+        EnumValues = @{
+            'Direction' = @('left', 'right', 'up', 'down')
         }
     }
     'Slider' = @{
@@ -3338,6 +3633,12 @@ $Script:MUIComponents = @{
             'ValueLabelDisplay' = @('valueLabelDisplay', 'value')
             'ValueLabelFormat' = @('valueLabelFormat', 'node')
         }
+        EnumValues = @{
+            'Color' = @('success', 'info', 'warning', 'error', 'primary', 'secondary')
+            'Orientation' = @('horizontal', 'vertical')
+            'Size' = @('small', 'medium')
+            'ValueLabelDisplay' = @('off', 'on', 'auto')
+        }
     }
     'Snackbar' = @{
         Component = 'Snackbar'
@@ -3375,6 +3676,8 @@ $Script:MUIComponents = @{
             'Title' = @('title', 'value')
             'TransitionDuration' = @('transitionDuration', 'value')
         }
+        EnumValues = @{
+        }
     }
     'SnackbarContent' = @{
         Component = 'SnackbarContent'
@@ -3406,6 +3709,9 @@ $Script:MUIComponents = @{
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
             'Variant' = @('variant', 'value')
+        }
+        EnumValues = @{
+            'Variant' = @('elevation', 'outlined')
         }
     }
     'SpeedDial' = @{
@@ -3443,6 +3749,9 @@ $Script:MUIComponents = @{
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
             'TransitionDuration' = @('transitionDuration', 'value')
+        }
+        EnumValues = @{
+            'Direction' = @('left', 'right', 'up', 'down')
         }
     }
     'SpeedDialAction' = @{
@@ -3490,6 +3799,9 @@ $Script:MUIComponents = @{
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'node')
         }
+        EnumValues = @{
+            'Placement' = @('bottom', 'left', 'right', 'top', 'auto', 'auto-start', 'auto-end', 'top-start', 'top-end', 'bottom-start', 'bottom-end', 'right-start', 'right-end', 'left-start', 'left-end')
+        }
     }
     'SpeedDialIcon' = @{
         Component = 'SpeedDialIcon'
@@ -3518,6 +3830,8 @@ $Script:MUIComponents = @{
             'Sx' = @('sx', 'value')
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
+        }
+        EnumValues = @{
         }
     }
     'Stack' = @{
@@ -3549,6 +3863,8 @@ $Script:MUIComponents = @{
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
             'UseFlexGap' = @('useFlexGap', 'value')
+        }
+        EnumValues = @{
         }
     }
     'Step' = @{
@@ -3582,6 +3898,8 @@ $Script:MUIComponents = @{
             'Sx' = @('sx', 'value')
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
+        }
+        EnumValues = @{
         }
     }
     'StepButton' = @{
@@ -3625,6 +3943,8 @@ $Script:MUIComponents = @{
             'Type' = @('type', 'value')
             'Value' = @('value', 'value')
         }
+        EnumValues = @{
+        }
     }
     'StepConnector' = @{
         Component = 'StepConnector'
@@ -3650,6 +3970,8 @@ $Script:MUIComponents = @{
             'Sx' = @('sx', 'value')
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
+        }
+        EnumValues = @{
         }
     }
     'StepContent' = @{
@@ -3679,6 +4001,8 @@ $Script:MUIComponents = @{
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
             'TransitionDuration' = @('transitionDuration', 'value')
+        }
+        EnumValues = @{
         }
     }
     'StepIcon' = @{
@@ -3717,6 +4041,10 @@ $Script:MUIComponents = @{
             'TitleAccess' = @('titleAccess', 'value')
             'ViewBox' = @('viewBox', 'value')
         }
+        EnumValues = @{
+            'Color' = @('disabled', 'inherit', 'action', 'success', 'info', 'warning', 'error', 'primary', 'secondary')
+            'FontSize' = @('small', 'inherit', 'large', 'medium')
+        }
     }
     'StepLabel' = @{
         Component = 'StepLabel'
@@ -3747,6 +4075,8 @@ $Script:MUIComponents = @{
             'Sx' = @('sx', 'value')
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
+        }
+        EnumValues = @{
         }
     }
     'Stepper' = @{
@@ -3783,6 +4113,10 @@ $Script:MUIComponents = @{
             'Title' = @('title', 'value')
             'Variant' = @('variant', 'value')
         }
+        EnumValues = @{
+            'Orientation' = @('horizontal', 'vertical')
+            'Variant' = @('elevation', 'outlined')
+        }
     }
     'SvgIcon' = @{
         Component = 'SvgIcon'
@@ -3817,6 +4151,10 @@ $Script:MUIComponents = @{
             'TitleAccess' = @('titleAccess', 'value')
             'Type' = @('type', 'value')
             'ViewBox' = @('viewBox', 'value')
+        }
+        EnumValues = @{
+            'Color' = @('disabled', 'inherit', 'action', 'success', 'info', 'warning', 'error', 'primary', 'secondary')
+            'FontSize' = @('small', 'inherit', 'large', 'medium')
         }
     }
     'SwipeableDrawer' = @{
@@ -3873,6 +4211,10 @@ $Script:MUIComponents = @{
             'TransitionDuration' = @('transitionDuration', 'value')
             'Variant' = @('variant', 'value')
         }
+        EnumValues = @{
+            'Anchor' = @('bottom', 'left', 'right', 'top')
+            'Variant' = @('permanent', 'persistent', 'temporary')
+        }
     }
     'Switch' = @{
         Component = 'Switch'
@@ -3925,6 +4267,10 @@ $Script:MUIComponents = @{
             'Type' = @('type', 'value')
             'Value' = @('value', 'value')
         }
+        EnumValues = @{
+            'Color' = @('default', 'success', 'info', 'warning', 'error', 'primary', 'secondary')
+            'Size' = @('small', 'medium')
+        }
     }
     'Tab' = @{
         Component = 'Tab'
@@ -3969,6 +4315,9 @@ $Script:MUIComponents = @{
             'Value' = @('value', 'value')
             'Wrapped' = @('wrapped', 'value')
         }
+        EnumValues = @{
+            'IconPosition' = @('bottom', 'top', 'start', 'end')
+        }
     }
     'Table' = @{
         Component = 'Table'
@@ -3999,6 +4348,10 @@ $Script:MUIComponents = @{
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
         }
+        EnumValues = @{
+            'Padding' = @('checkbox', 'none', 'normal')
+            'Size' = @('small', 'medium')
+        }
     }
     'TableBody' = @{
         Component = 'TableBody'
@@ -4025,6 +4378,8 @@ $Script:MUIComponents = @{
             'Sx' = @('sx', 'value')
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
+        }
+        EnumValues = @{
         }
     }
     'TableCell' = @{
@@ -4059,6 +4414,12 @@ $Script:MUIComponents = @{
             'Title' = @('title', 'value')
             'Variant' = @('variant', 'value')
         }
+        EnumValues = @{
+            'Align' = @('left', 'right', 'center', 'inherit', 'justify')
+            'Padding' = @('checkbox', 'none', 'normal')
+            'Size' = @('small', 'medium')
+            'Variant' = @('body', 'footer', 'head')
+        }
     }
     'TableContainer' = @{
         Component = 'TableContainer'
@@ -4085,6 +4446,8 @@ $Script:MUIComponents = @{
             'Sx' = @('sx', 'value')
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
+        }
+        EnumValues = @{
         }
     }
     'TableFooter' = @{
@@ -4113,6 +4476,8 @@ $Script:MUIComponents = @{
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
         }
+        EnumValues = @{
+        }
     }
     'TableHead' = @{
         Component = 'TableHead'
@@ -4139,6 +4504,8 @@ $Script:MUIComponents = @{
             'Sx' = @('sx', 'value')
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
+        }
+        EnumValues = @{
         }
     }
     'TablePagination' = @{
@@ -4188,6 +4555,12 @@ $Script:MUIComponents = @{
             'Title' = @('title', 'value')
             'Variant' = @('variant', 'value')
         }
+        EnumValues = @{
+            'Align' = @('left', 'right', 'center', 'inherit', 'justify')
+            'Padding' = @('checkbox', 'none', 'normal')
+            'Size' = @('small', 'medium')
+            'Variant' = @('body', 'footer', 'head')
+        }
     }
     'TableRow' = @{
         Component = 'TableRow'
@@ -4216,6 +4589,8 @@ $Script:MUIComponents = @{
             'Sx' = @('sx', 'value')
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
+        }
+        EnumValues = @{
         }
     }
     'TableSortLabel' = @{
@@ -4261,6 +4636,9 @@ $Script:MUIComponents = @{
             'TouchRippleProps' = @('TouchRippleProps', 'value')
             'Type' = @('type', 'value')
         }
+        EnumValues = @{
+            'Direction' = @('desc', 'asc')
+        }
     }
     'Tabs' = @{
         Component = 'Tabs'
@@ -4301,6 +4679,12 @@ $Script:MUIComponents = @{
             'Variant' = @('variant', 'value')
             'VisibleScrollbar' = @('visibleScrollbar', 'value')
         }
+        EnumValues = @{
+            'IndicatorColor' = @('primary', 'secondary')
+            'Orientation' = @('horizontal', 'vertical')
+            'TextColor' = @('inherit', 'primary', 'secondary')
+            'Variant' = @('standard', 'fullWidth', 'scrollable')
+        }
     }
     'TextareaAutosize' = @{
         Component = 'TextareaAutosize'
@@ -4334,6 +4718,8 @@ $Script:MUIComponents = @{
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
             'Value' = @('value', 'value')
+        }
+        EnumValues = @{
         }
     }
     'TextField' = @{
@@ -4388,6 +4774,12 @@ $Script:MUIComponents = @{
             'Value' = @('value', 'value')
             'Variant' = @('variant', 'value')
         }
+        EnumValues = @{
+            'Color' = @('success', 'info', 'warning', 'error', 'primary', 'secondary')
+            'Margin' = @('none', 'dense', 'normal')
+            'Size' = @('small', 'medium')
+            'Variant' = @('outlined', 'filled', 'standard')
+        }
     }
     'ToggleButton' = @{
         Component = 'ToggleButton'
@@ -4434,6 +4826,10 @@ $Script:MUIComponents = @{
             'Type' = @('type', 'value')
             'Value' = @('value', 'value')
         }
+        EnumValues = @{
+            'Color' = @('standard', 'success', 'info', 'warning', 'error', 'primary', 'secondary')
+            'Size' = @('small', 'large', 'medium')
+        }
     }
     'ToggleButtonGroup' = @{
         Component = 'ToggleButtonGroup'
@@ -4468,6 +4864,11 @@ $Script:MUIComponents = @{
             'Title' = @('title', 'value')
             'Value' = @('value', 'value')
         }
+        EnumValues = @{
+            'Color' = @('standard', 'success', 'info', 'warning', 'error', 'primary', 'secondary')
+            'Orientation' = @('horizontal', 'vertical')
+            'Size' = @('small', 'large', 'medium')
+        }
     }
     'Toolbar' = @{
         Component = 'Toolbar'
@@ -4496,6 +4897,9 @@ $Script:MUIComponents = @{
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'value')
             'Variant' = @('variant', 'value')
+        }
+        EnumValues = @{
+            'Variant' = @('dense', 'regular')
         }
     }
     'Tooltip' = @{
@@ -4541,6 +4945,9 @@ $Script:MUIComponents = @{
             'TabIndex' = @('tabIndex', 'value')
             'Title' = @('title', 'node')
         }
+        EnumValues = @{
+            'Placement' = @('bottom', 'left', 'right', 'top', 'auto', 'auto-start', 'auto-end', 'top-start', 'top-end', 'bottom-start', 'bottom-end', 'right-start', 'right-end', 'left-start', 'left-end')
+        }
     }
     'Typography' = @{
         Component = 'Typography'
@@ -4573,6 +4980,10 @@ $Script:MUIComponents = @{
             'Title' = @('title', 'value')
             'Variant' = @('variant', 'value')
             'VariantMapping' = @('variantMapping', 'value')
+        }
+        EnumValues = @{
+            'Align' = @('left', 'right', 'center', 'inherit', 'justify')
+            'Variant' = @('button', 'caption', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'inherit', 'subtitle1', 'subtitle2', 'body1', 'body2', 'overline')
         }
     }
     'Zoom' = @{
@@ -4614,6 +5025,8 @@ $Script:MUIComponents = @{
             'Title' = @('title', 'value')
             'UnmountOnExit' = @('unmountOnExit', 'value')
         }
+        EnumValues = @{
+        }
     }
     'Icon' = @{
         Component = 'PsuIcon'
@@ -4650,6 +5063,11 @@ $Script:MUIComponents = @{
             'Type' = @('type', 'value')
             'Variant' = @('variant', 'value')
             'ViewBox' = @('viewBox', 'value')
+        }
+        EnumValues = @{
+            'Color' = @('inherit', 'action', 'disabled', 'primary', 'secondary', 'error', 'info', 'success', 'warning')
+            'FontSize' = @('small', 'inherit', 'large', 'medium')
+            'Variant' = @('Filled', 'Outlined', 'Rounded', 'TwoTone', 'Sharp')
         }
     }
 }
