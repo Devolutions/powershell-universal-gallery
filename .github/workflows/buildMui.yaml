@@ -1,0 +1,90 @@
+name: Build Material UI app framework
+on:
+  pull_request:
+    paths:
+      - 'Apps/PowerShellUniversal.Mui/**'
+      - '.github/workflows/buildMui.yaml'
+  push:
+    branches: [main]
+    paths:
+      - 'Apps/PowerShellUniversal.Mui/**'
+      - '.github/workflows/buildMui.yaml'
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: 'Publish the built module to the PowerShell Gallery'
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-mui-${{ github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    shell: pwsh
+    working-directory: Apps/PowerShellUniversal.Mui
+
+jobs:
+  build:
+    name: Build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: Apps/PowerShellUniversal.Mui/package-lock.json
+
+      - name: Build
+        run: ./build.ps1 -Configuration Release
+
+      - name: Check generated files are up to date
+        run: |
+          npm run generate
+          if ($LASTEXITCODE -ne 0) {
+            throw 'npm run generate failed.'
+          }
+
+          $changes = git status --porcelain -- .
+          if ($changes) {
+            $changes
+            throw 'Generated cmdlets or catalog are out of date. Run "npm run generate" in Apps/PowerShellUniversal.Mui and commit the result.'
+          }
+
+      - name: Verify module
+        run: ./tools/Test-Module.ps1
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PowerShellUniversal.Mui
+          path: Apps/PowerShellUniversal.Mui/output
+          if-no-files-found: error
+
+  publish:
+    name: Publish
+    needs: build
+    if: github.event_name == 'workflow_dispatch' && inputs.publish && github.ref == 'refs/heads/main'
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: pwsh
+        working-directory: .
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: PowerShellUniversal.Mui
+          path: ${{ runner.temp }}/PowerShellUniversal.Mui
+
+      - name: Publish
+        env:
+          NUGET_API_KEY: ${{ secrets.GALLERY_API_KEY }}
+        run: |
+          # Publish-Module requires the folder name to match the module name.
+          Publish-Module -Path (Join-Path $env:RUNNER_TEMP 'PowerShellUniversal.Mui') -NuGetApiKey $env:NUGET_API_KEY
