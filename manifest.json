@@ -183,6 +183,20 @@
     "description": "A barcode scanner component for PowerShell universal. Uses your device camera, compatible with mobile devices."
   },
   {
+    "name": "PowerShellUniversal.Component.ECharts",
+    "version": "0.4.0",
+    "source": "PowerShellGallery",
+    "projectUrl": "https://powershell-universal-components.eize.dev/echarts/",
+    "description": "Interactive Apache ECharts charts for PowerShell Universal apps (docs: https://powershell-universal-components.eize.dev/echarts/): zoom, range selection, click events, linked charts, light and dark theme, CSV and Excel export, fed straight from SQL DataTables, REST results and PowerShell objects."
+  },
+  {
+    "name": "PowerShellUniversal.Component.ECharts.Demo",
+    "version": "0.4.0",
+    "source": "PowerShellGallery",
+    "projectUrl": "https://powershell-universal-components.eize.dev/demo/",
+    "description": "Showcase app for PowerShellUniversal.Component.ECharts (docs: https://powershell-universal-components.eize.dev/demo/): ticket report, finance, managed services, operations, a data platform combining many source systems, layouts and live data, all with generated data."
+  },
+  {
     "name": "PowerShellUniversal.Component.Pivot",
     "version": "0.15.0",
     "source": "PowerShellGallery",
