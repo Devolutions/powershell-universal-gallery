@@ -85,6 +85,8 @@ If you have the permissions to publish to the PowerShell Gallery, run the `Publi
 
 Modules with a build step are published from their build output instead, and the generic action refuses them. `Apps/PowerShellUniversal.Mui` is one of these: its `Build Material UI app framework` action builds and verifies the module on every change, and publishes it when run manually on `main` with `publish` enabled.
 
+The [Dashboard app framework](Apps/PowerShellUniversal.Dashboard/README.md) follows the same process with the `Build Dashboard app framework` action.
+
 ### Syncing the gallery manifest
 
 This repository keeps `manifest.json` in sync with the PowerShell Gallery. Packages tagged with `PowerShellUniversal` are discovered automatically and added to the manifest.
