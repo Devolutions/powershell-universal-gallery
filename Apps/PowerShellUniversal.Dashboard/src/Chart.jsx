@@ -41,7 +41,7 @@ export default function Chart({ view, rows }) {
         plot = <Plot data={data}>
             {grid}<XAxis dataKey="x" minTickGap={18} /><YAxis width="auto" />
             {series.map((field, i) => <Mark key={i} name={field} dataKey={`v${i}`} stroke={color(i)} fill={color(i)}
-                stackId={options.stacked ? 'total' : undefined} dot={chartType === 'line' && data.length === 1}
+                stackId={options.stacked ? 'total' : undefined} dot={chartType === 'line'}
                 isAnimationActive={false} />)}
             {tooltip}{legend}
         </Plot>;
