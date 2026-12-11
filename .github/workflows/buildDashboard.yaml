@@ -1,0 +1,56 @@
+name: Build Dashboard app framework
+on:
+  pull_request:
+    paths: ['Apps/PowerShellUniversal.Dashboard/**', '.github/workflows/buildDashboard.yaml']
+  push:
+    branches: [main]
+    paths: ['Apps/PowerShellUniversal.Dashboard/**', '.github/workflows/buildDashboard.yaml']
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish the built module to the PowerShell Gallery
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: pwsh
+    working-directory: Apps/PowerShellUniversal.Dashboard
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: Apps/PowerShellUniversal.Dashboard/package-lock.json
+      - run: ./build.ps1
+      - run: ./tests/Test-Module.ps1
+      - run: npm test
+      - run: npx playwright install --with-deps chromium --only-shell
+      - run: npm run test:browser
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PowerShellUniversal.Dashboard
+          path: Apps/PowerShellUniversal.Dashboard/output
+          if-no-files-found: error
+  publish:
+    needs: build
+    if: github.event_name == 'workflow_dispatch' && inputs.publish && github.ref == 'refs/heads/main'
+    runs-on: windows-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: PowerShellUniversal.Dashboard
+          path: ${{ runner.temp }}/PowerShellUniversal.Dashboard
+      - shell: pwsh
+        working-directory: .
+        env:
+          NUGET_API_KEY: ${{ secrets.GALLERY_API_KEY }}
+        run: Publish-Module -Path (Join-Path $env:RUNNER_TEMP 'PowerShellUniversal.Dashboard') -NuGetApiKey $env:NUGET_API_KEY

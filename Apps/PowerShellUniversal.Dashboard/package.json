@@ -1,0 +1,26 @@
+{
+  "name": "powershelluniversal-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "test": "node --test tests/*.test.js",
+    "test:browser": "playwright test"
+  },
+  "dependencies": {
+    "@microsoft/signalr": "11.0.0",
+    "@tanstack/react-table": "^8.21.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-is": "19.3.1",
+    "recharts": "3.11.3"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@tailwindcss/vite": "4.3.5",
+    "daisyui": "5.8.3",
+    "tailwindcss": "4.3.5",
+    "vite": "8.4.2"
+  }
+}
