@@ -83,6 +83,8 @@ We currently do not require tests but prefer any tests are written in Pester. We
 
 If you have the permissions to publish to the PowerShell Gallery, run the `Publish to PowerShell Gallery` GitHub Action and specify the folder to publish. For example: `Scripts/ActiveDirectory/`.
 
+Modules with a build step are published from their build output instead, and the generic action refuses them. `Apps/PowerShellUniversal.Mui` is one of these: its `Build Material UI app framework` action builds and verifies the module on every change, and publishes it when run manually on `main` with `publish` enabled.
+
 ### Syncing the gallery manifest
 
 This repository keeps `manifest.json` in sync with the PowerShell Gallery. Packages tagged with `PowerShellUniversal` are discovered automatically and added to the manifest.

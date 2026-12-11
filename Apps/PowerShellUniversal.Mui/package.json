@@ -1,0 +1,32 @@
+{
+  "name": "powershelluniversal-mui",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Material UI app framework for PowerShell Universal.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "generate": "node tools/generate.mjs"
+  },
+  "dependencies": {
+    "@emotion/cache": "11.14.0",
+    "@emotion/react": "11.14.0",
+    "@emotion/styled": "11.14.1",
+    "@fontsource/roboto": "5.3.1",
+    "@microsoft/signalr": "11.0.0",
+    "@mui/icons-material": "9.6.0",
+    "@mui/material": "9.6.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "stylis": "4.3.6",
+    "stylis-plugin-rtl": "2.1.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react-swc": "4.3.3",
+    "typescript": "5.9.3",
+    "vite": "8.4.2"
+  }
+}
