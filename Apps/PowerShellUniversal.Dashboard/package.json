@@ -22,5 +22,8 @@
     "daisyui": "5.8.3",
     "tailwindcss": "4.3.5",
     "vite": "8.4.2"
+  },
+  "engines": {
+    "npm": ">=11.17.0"
   }
 }
