@@ -183,6 +183,13 @@
     "description": "A barcode scanner component for PowerShell universal. Uses your device camera, compatible with mobile devices."
   },
   {
+    "name": "PowerShellUniversal.Component.KanbanKit",
+    "version": "1.0.0",
+    "source": "PowerShellGallery",
+    "projectUrl": "https://github.com/steviecoaster/PowerShellUniversal.Component.KanbanKit",
+    "description": "React Kanban Kit boards with styling presets, inline editing, card creation, and lazy loading for PowerShell Universal."
+  },
+  {
     "name": "PowerShellUniversal.Component.Pivot",
     "version": "0.18.1",
     "source": "PowerShellGallery",
