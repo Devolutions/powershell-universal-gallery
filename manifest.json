@@ -183,6 +183,20 @@
     "description": "A barcode scanner component for PowerShell universal. Uses your device camera, compatible with mobile devices."
   },
   {
+    "name": "PowerShellUniversal.Component.Gantt",
+    "version": "0.1.0",
+    "source": "PowerShellGallery",
+    "projectUrl": "https://powershell-universal-components.eize.dev/gantt/",
+    "description": "A Gantt chart and roadmap for PowerShell Universal apps (docs: https://powershell-universal-components.eize.dev/gantt/): tasks, milestones and dependencies from SQL, REST or PowerShell, with a detail panel, search, export and editing that reports to PowerShell."
+  },
+  {
+    "name": "PowerShellUniversal.Component.Gantt.Demo",
+    "version": "0.1.0",
+    "source": "PowerShellGallery",
+    "projectUrl": "https://powershell-universal-components.eize.dev/gantt/demo/",
+    "description": "Showcase app for PowerShellUniversal.Component.Gantt (docs: https://powershell-universal-components.eize.dev/gantt/demo/): a change in days, a server migration to edit, a rollout in rings and a roadmap, all with generated data."
+  },
+  {
     "name": "PowerShellUniversal.Component.Pivot",
     "version": "0.18.1",
     "source": "PowerShellGallery",
